@@ -1,4 +1,4 @@
-# 
+# Premium RAGFlow flux de travail. Avec support multilingue et intégration de base de données vectorielle — optimisé pour des performances et une efficacité maximales.
 
 
 
